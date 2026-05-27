@@ -1,0 +1,6 @@
+{
+  "name": "LogoForge",
+  "description": "Custom high-fidelity retro NASA Space Patch & Mission Logo designer with Gemini brainstormer and generative custom AI visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
